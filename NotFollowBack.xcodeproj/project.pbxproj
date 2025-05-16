@@ -1,0 +1,572 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F41729172E570A9A0064B4F9 /* tutorial_computer.mov in Resources */ = {isa = PBXBuildFile; fileRef = F41729162E570A9A0064B4F9 /* tutorial_computer.mov */; };
+		F41729192E570E250064B4F9 /* tutorial_phone.mov in Resources */ = {isa = PBXBuildFile; fileRef = F41729182E570E250064B4F9 /* tutorial_phone.mov */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F43B06342DD7735D00D935D2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F43B061E2DD7735B00D935D2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F43B06252DD7735B00D935D2;
+			remoteInfo = InstagramParser;
+		};
+		F43B063E2DD7735D00D935D2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F43B061E2DD7735B00D935D2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F43B06252DD7735B00D935D2;
+			remoteInfo = InstagramParser;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F41729162E570A9A0064B4F9 /* tutorial_computer.mov */ = {isa = PBXFileReference; lastKnownFileType = video.quicktime; path = tutorial_computer.mov; sourceTree = "<group>"; };
+		F41729182E570E250064B4F9 /* tutorial_phone.mov */ = {isa = PBXFileReference; lastKnownFileType = video.quicktime; path = tutorial_phone.mov; sourceTree = "<group>"; };
+		F43B06262DD7735B00D935D2 /* NotFollowBack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NotFollowBack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F43B06332DD7735D00D935D2 /* NotFollowBackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NotFollowBackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F43B063D2DD7735D00D935D2 /* NotFollowBackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NotFollowBackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F43B06282DD7735B00D935D2 /* InstagramParser */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = InstagramParser;
+			sourceTree = "<group>";
+		};
+		F43B06362DD7735D00D935D2 /* InstagramParserTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = InstagramParserTests;
+			sourceTree = "<group>";
+		};
+		F43B06402DD7735D00D935D2 /* InstagramParserUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = InstagramParserUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F43B06232DD7735B00D935D2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F43B06302DD7735D00D935D2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F43B063A2DD7735D00D935D2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F43B061D2DD7735B00D935D2 = {
+			isa = PBXGroup;
+			children = (
+				F41729162E570A9A0064B4F9 /* tutorial_computer.mov */,
+				F43B06282DD7735B00D935D2 /* InstagramParser */,
+				F43B06362DD7735D00D935D2 /* InstagramParserTests */,
+				F43B06402DD7735D00D935D2 /* InstagramParserUITests */,
+				F43B06272DD7735B00D935D2 /* Products */,
+				F41729182E570E250064B4F9 /* tutorial_phone.mov */,
+			);
+			sourceTree = "<group>";
+		};
+		F43B06272DD7735B00D935D2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F43B06262DD7735B00D935D2 /* NotFollowBack.app */,
+				F43B06332DD7735D00D935D2 /* NotFollowBackTests.xctest */,
+				F43B063D2DD7735D00D935D2 /* NotFollowBackUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F43B06252DD7735B00D935D2 /* NotFollowBack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F43B06472DD7735D00D935D2 /* Build configuration list for PBXNativeTarget "NotFollowBack" */;
+			buildPhases = (
+				F43B06222DD7735B00D935D2 /* Sources */,
+				F43B06232DD7735B00D935D2 /* Frameworks */,
+				F43B06242DD7735B00D935D2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F43B06282DD7735B00D935D2 /* InstagramParser */,
+			);
+			name = NotFollowBack;
+			packageProductDependencies = (
+			);
+			productName = InstagramParser;
+			productReference = F43B06262DD7735B00D935D2 /* NotFollowBack.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F43B06322DD7735D00D935D2 /* NotFollowBackTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F43B064A2DD7735D00D935D2 /* Build configuration list for PBXNativeTarget "NotFollowBackTests" */;
+			buildPhases = (
+				F43B062F2DD7735D00D935D2 /* Sources */,
+				F43B06302DD7735D00D935D2 /* Frameworks */,
+				F43B06312DD7735D00D935D2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F43B06352DD7735D00D935D2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F43B06362DD7735D00D935D2 /* InstagramParserTests */,
+			);
+			name = NotFollowBackTests;
+			packageProductDependencies = (
+			);
+			productName = InstagramParserTests;
+			productReference = F43B06332DD7735D00D935D2 /* NotFollowBackTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F43B063C2DD7735D00D935D2 /* NotFollowBackUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F43B064D2DD7735D00D935D2 /* Build configuration list for PBXNativeTarget "NotFollowBackUITests" */;
+			buildPhases = (
+				F43B06392DD7735D00D935D2 /* Sources */,
+				F43B063A2DD7735D00D935D2 /* Frameworks */,
+				F43B063B2DD7735D00D935D2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F43B063F2DD7735D00D935D2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F43B06402DD7735D00D935D2 /* InstagramParserUITests */,
+			);
+			name = NotFollowBackUITests;
+			packageProductDependencies = (
+			);
+			productName = InstagramParserUITests;
+			productReference = F43B063D2DD7735D00D935D2 /* NotFollowBackUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F43B061E2DD7735B00D935D2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					F43B06252DD7735B00D935D2 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					F43B06322DD7735D00D935D2 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = F43B06252DD7735B00D935D2;
+					};
+					F43B063C2DD7735D00D935D2 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = F43B06252DD7735B00D935D2;
+					};
+				};
+			};
+			buildConfigurationList = F43B06212DD7735B00D935D2 /* Build configuration list for PBXProject "NotFollowBack" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F43B061D2DD7735B00D935D2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F43B06272DD7735B00D935D2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F43B06252DD7735B00D935D2 /* NotFollowBack */,
+				F43B06322DD7735D00D935D2 /* NotFollowBackTests */,
+				F43B063C2DD7735D00D935D2 /* NotFollowBackUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F43B06242DD7735B00D935D2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F41729172E570A9A0064B4F9 /* tutorial_computer.mov in Resources */,
+				F41729192E570E250064B4F9 /* tutorial_phone.mov in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F43B06312DD7735D00D935D2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F43B063B2DD7735D00D935D2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F43B06222DD7735B00D935D2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F43B062F2DD7735D00D935D2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F43B06392DD7735D00D935D2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F43B06352DD7735D00D935D2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F43B06252DD7735B00D935D2 /* NotFollowBack */;
+			targetProxy = F43B06342DD7735D00D935D2 /* PBXContainerItemProxy */;
+		};
+		F43B063F2DD7735D00D935D2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F43B06252DD7735B00D935D2 /* NotFollowBack */;
+			targetProxy = F43B063E2DD7735D00D935D2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F43B06452DD7735D00D935D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F43B06462DD7735D00D935D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F43B06482DD7735D00D935D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AYHVV9AGN9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NotFollowBack;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = carlo.InstagramParser;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F43B06492DD7735D00D935D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AYHVV9AGN9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NotFollowBack;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = carlo.InstagramParser;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F43B064B2DD7735D00D935D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = carlo.InstagramParserTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NotFollowBack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NotFollowBack";
+			};
+			name = Debug;
+		};
+		F43B064C2DD7735D00D935D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = carlo.InstagramParserTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NotFollowBack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NotFollowBack";
+			};
+			name = Release;
+		};
+		F43B064E2DD7735D00D935D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = carlo.InstagramParserUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = InstagramParser;
+			};
+			name = Debug;
+		};
+		F43B064F2DD7735D00D935D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = carlo.InstagramParserUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = InstagramParser;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F43B06212DD7735B00D935D2 /* Build configuration list for PBXProject "NotFollowBack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F43B06452DD7735D00D935D2 /* Debug */,
+				F43B06462DD7735D00D935D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F43B06472DD7735D00D935D2 /* Build configuration list for PBXNativeTarget "NotFollowBack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F43B06482DD7735D00D935D2 /* Debug */,
+				F43B06492DD7735D00D935D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F43B064A2DD7735D00D935D2 /* Build configuration list for PBXNativeTarget "NotFollowBackTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F43B064B2DD7735D00D935D2 /* Debug */,
+				F43B064C2DD7735D00D935D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F43B064D2DD7735D00D935D2 /* Build configuration list for PBXNativeTarget "NotFollowBackUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F43B064E2DD7735D00D935D2 /* Debug */,
+				F43B064F2DD7735D00D935D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F43B061E2DD7735B00D935D2 /* Project object */;
+}
