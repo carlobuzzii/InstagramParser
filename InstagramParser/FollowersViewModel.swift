@@ -66,38 +66,60 @@ class FollowersViewModel: ObservableObject {
         }
 
         var users: [String] = []
+
         for entry in relationships {
-            if let stringList = entry["string_list_data"] as? [[String: Any]] {
-                for userDict in stringList {
-                    if let value = userDict["value"] as? String {
-                        users.append(value)
-                    }
-                }
+            if let title = entry["title"] as? String, !title.isEmpty {
+                users.append(title)
             }
         }
+
         return users
     }
 
     // MARK: - Folder Loader
-    func loadFolder(_ connectionsFolder: URL) {
-        let followersFolder = connectionsFolder.appendingPathComponent("followers_and_following")
+    func loadFolder(_ selectedFolder: URL) {
         let fileManager = FileManager.default
 
-        guard fileManager.fileExists(atPath: followersFolder.path),
-              let enumerator = fileManager.enumerator(at: followersFolder, includingPropertiesForKeys: nil) else {
-            print("Folder not found: \(followersFolder.path)")
+        let folderToScan: URL
+        if selectedFolder.lastPathComponent == "followers_and_following" {
+            folderToScan = selectedFolder
+        } else {
+            folderToScan = selectedFolder.appendingPathComponent("followers_and_following")
+        }
+
+        guard fileManager.fileExists(atPath: folderToScan.path),
+              let enumerator = fileManager.enumerator(at: folderToScan, includingPropertiesForKeys: nil) else {
+            print("Folder not found: \(folderToScan.path)")
             return
         }
+
+        var foundFollowers = false
+        var foundFollowing = false
 
         for case let fileURL as URL in enumerator {
             guard fileURL.pathExtension.lowercased() == "json" else { continue }
             let fileName = fileURL.lastPathComponent.lowercased()
 
             if fileName.contains("followers") {
+                foundFollowers = true
                 updateFollowers(from: fileURL)
             } else if fileName.contains("following") {
+                foundFollowing = true
                 updateFollowing(from: fileURL)
             }
+        }
+
+        print("Scanned folder: \(folderToScan.path)")
+        print("Found followers file: \(foundFollowers)")
+        print("Found following file: \(foundFollowing)")
+    }
+    
+    func clearData() {
+        DispatchQueue.main.async {
+            self.username = ""
+            self.followers = []
+            self.following = []
+            self.notFollowingBack = []
         }
     }
 }

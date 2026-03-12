@@ -31,6 +31,7 @@
 /* Begin PBXFileReference section */
 		F41729162E570A9A0064B4F9 /* tutorial_computer.mov */ = {isa = PBXFileReference; lastKnownFileType = video.quicktime; path = tutorial_computer.mov; sourceTree = "<group>"; };
 		F41729182E570E250064B4F9 /* tutorial_phone.mov */ = {isa = PBXFileReference; lastKnownFileType = video.quicktime; path = tutorial_phone.mov; sourceTree = "<group>"; };
+		F41F45A62F6300CB0031128D /* NotFollowBack-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "NotFollowBack-Info.plist"; sourceTree = "<group>"; };
 		F43B06262DD7735B00D935D2 /* NotFollowBack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NotFollowBack.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F43B06332DD7735D00D935D2 /* NotFollowBackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NotFollowBackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F43B063D2DD7735D00D935D2 /* NotFollowBackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NotFollowBackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -82,6 +83,7 @@
 		F43B061D2DD7735B00D935D2 = {
 			isa = PBXGroup;
 			children = (
+				F41F45A62F6300CB0031128D /* NotFollowBack-Info.plist */,
 				F41729162E570A9A0064B4F9 /* tutorial_computer.mov */,
 				F43B06282DD7735B00D935D2 /* InstagramParser */,
 				F43B06362DD7735D00D935D2 /* InstagramParserTests */,
@@ -410,17 +412,19 @@
 				DEVELOPMENT_TEAM = AYHVV9AGN9;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = NotFollowBack;
+				INFOPLIST_FILE = "NotFollowBack-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = InstaUNfollow;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = carlo.InstagramParser;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -440,17 +444,19 @@
 				DEVELOPMENT_TEAM = AYHVV9AGN9;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = NotFollowBack;
+				INFOPLIST_FILE = "NotFollowBack-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = InstaUNfollow;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = carlo.InstagramParser;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -466,7 +472,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = carlo.InstagramParserTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -484,7 +490,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = carlo.InstagramParserTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
