@@ -100,11 +100,13 @@ struct InstructionsView: View {
 
 // MARK: - ContentView
 struct ContentView: View {
+    // MARK: - Variable
     @StateObject private var viewModel = FollowersViewModel()
     @State private var showingPicker = false
     @State private var showingInstructions = false
     @State private var searchText: String = ""
 
+    // MARK: - list building
     var filteredUsers: [String] {
         if searchText.isEmpty {
             return viewModel.notFollowingBack
@@ -136,7 +138,7 @@ struct ContentView: View {
                         endPoint: .bottomTrailing
                     )
                     .ignoresSafeArea()
-
+                    // MARK: - upper part
                     VStack(spacing: isSmallPhone ? 12 : 16) {
                         VStack(alignment: .leading, spacing: 10) {
                             Text("Who not follow you back?")
@@ -149,7 +151,7 @@ struct ContentView: View {
                         }
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .glassCard(padding: cardPadding)
-
+                        // MARK: - counter
                         VStack(alignment: .leading, spacing: 6) {
                             Text("Followers: \(viewModel.followers.count)")
                             Text("Following: \(viewModel.following.count)")
@@ -219,26 +221,57 @@ struct ContentView: View {
                             .frame(maxWidth: .infinity, maxHeight: .infinity)
                         }
                         
-                        Button(role: .destructive) {
-                            searchText = ""
-                            viewModel.clearData()
-                        } label: {
-                            Label("Clear information", systemImage: "trash")
-                                .frame(maxWidth: .infinity)
-                        }
-                        .glassButton()
+                        Group {
+                            if useVerticalButtons {
+                                VStack(spacing: 10) {
+                                    Button(role: .destructive) {
+                                        searchText = ""
+                                        viewModel.clearData()
+                                    } label: {
+                                        Label("Clear information", systemImage: "trash")
+                                            .frame(maxWidth: .infinity)
+                                    }
+                                    .glassButton()
 
-                        Button {
-                            showingPicker = true
-                        } label: {
-                            Label("Load connections folder", systemImage: "folder.fill.badge.plus")
-                                .frame(maxWidth: .infinity)
+                                    Button {
+                                        showingPicker = true
+                                    } label: {
+                                        Label("Load connections folder", systemImage: "folder.fill.badge.plus")
+                                            .frame(maxWidth: .infinity)
+                                    }
+                                    .glassButton(
+                                        horizontal: isSmallPhone ? 14 : 18,
+                                        vertical: isSmallPhone ? 12 : 14,
+                                        cornerRadius: isSmallPhone ? 18 : 22
+                                    )
+                                }
+                            } else {
+                                HStack(spacing: 12) {
+                                    Button(role: .destructive) {
+                                        searchText = ""
+                                        viewModel.clearData()
+                                    } label: {
+                                        Label("Clear information", systemImage: "trash")
+                                            .frame(maxWidth: .infinity)
+                                    }
+                                    .glassButton()
+
+                                    Button {
+                                        showingPicker = true
+                                    } label: {
+                                        Label("Load connections folder", systemImage: "folder.fill.badge.plus")
+                                            .frame(maxWidth: .infinity)
+                                    }
+                                    .glassButton(
+                                        horizontal: isSmallPhone ? 14 : 18,
+                                        vertical: isSmallPhone ? 12 : 14,
+                                        cornerRadius: isSmallPhone ? 18 : 22
+                                    )
+                                }
+                            }
                         }
-                        .glassButton(
-                            horizontal: isSmallPhone ? 14 : 18,
-                            vertical: isSmallPhone ? 12 : 14,
-                            cornerRadius: isSmallPhone ? 18 : 22
-                        )
+                        
+        
                     }
                     .padding(.horizontal, sidePadding)
                     .padding(.vertical, 12)
