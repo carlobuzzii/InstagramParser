@@ -79,39 +79,70 @@ class FollowersViewModel: ObservableObject {
     // MARK: - Folder Loader
     func loadFolder(_ selectedFolder: URL) {
         let fileManager = FileManager.default
-
-        let folderToScan: URL
-        if selectedFolder.lastPathComponent == "followers_and_following" {
-            folderToScan = selectedFolder
-        } else {
-            folderToScan = selectedFolder.appendingPathComponent("followers_and_following")
+        
+        guard let enumerator = fileManager.enumerator(
+            at: selectedFolder,
+            includingPropertiesForKeys: [.contentModificationDateKey],
+            options: [.skipsHiddenFiles]
+        ) else {
+            print("Could not scan folder")
+            return
         }
 
-        guard fileManager.fileExists(atPath: folderToScan.path),
-              let enumerator = fileManager.enumerator(at: folderToScan, includingPropertiesForKeys: nil) else {
-            print("Folder not found: \(folderToScan.path)")
+        var foundFolders: [(url: URL, date: Date)] = []
+
+        // Find all followers_and_following folders
+        for case let url as URL in enumerator {
+            if url.lastPathComponent == "followers_and_following" {
+                
+                if let values = try? url.resourceValues(forKeys: [.contentModificationDateKey]),
+                   let date = values.contentModificationDate {
+                    
+                    foundFolders.append((url, date))
+                }
+            }
+        }
+
+        // Pick newest folder
+        guard let newestFolder = foundFolders
+            .sorted(by: { $0.date > $1.date })
+            .first?.url else {
+            print("No followers_and_following folder found")
+            return
+        }
+
+        print("Using newest folder:", newestFolder.path)
+
+        loadFollowersAndFollowing(from: newestFolder)
+    }
+    
+    
+    func loadFollowersAndFollowing(from folder: URL) {
+        let fileManager = FileManager.default
+        
+        guard let files = fileManager.enumerator(at: folder, includingPropertiesForKeys: nil) else {
             return
         }
 
         var foundFollowers = false
         var foundFollowing = false
 
-        for case let fileURL as URL in enumerator {
+        for case let fileURL as URL in files {
             guard fileURL.pathExtension.lowercased() == "json" else { continue }
-            let fileName = fileURL.lastPathComponent.lowercased()
 
-            if fileName.contains("followers") {
+            let name = fileURL.lastPathComponent.lowercased()
+
+            if name.contains("followers") {
                 foundFollowers = true
                 updateFollowers(from: fileURL)
-            } else if fileName.contains("following") {
+            } else if name.contains("following") {
                 foundFollowing = true
                 updateFollowing(from: fileURL)
             }
         }
 
-        print("Scanned folder: \(folderToScan.path)")
-        print("Found followers file: \(foundFollowers)")
-        print("Found following file: \(foundFollowing)")
+        print("Followers found:", foundFollowers)
+        print("Following found:", foundFollowing)
     }
     
     func clearData() {
